@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>바나나 익힘 정도 인식 서비스</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>바나나 익힘 정도 인식</h1>
+        <div class="camera-container">
+            <video id="video" autoplay muted playsinline></video>
+            <canvas id="canvas" style="display: none;"></canvas>
+        </div>
+        <div class="controls">
+            <button id="startBtn">시작</button>
+            <button id="retryBtn" style="display: none;">다시 인식</button>
+        </div>
+        <div id="countdown" class="countdown"></div>
+        <div id="result" class="result"></div>
+        <div id="status" class="status">카메라 연결을 준비 중입니다...</div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
